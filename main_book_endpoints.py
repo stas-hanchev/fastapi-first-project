@@ -46,4 +46,4 @@ def create_book(book: Book):
     return book
 
 if __name__ == "__main__":
-    uvicorn.run("main:app", reload=True)
+    uvicorn.run("main_book_endpoints:app", reload=True)
